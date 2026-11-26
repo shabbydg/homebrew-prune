@@ -1,6 +1,6 @@
 cask "prune" do
-  version "0.9.14"
-  sha256 "bb2a166ff0354265c97c91fbe2fdc9b7d08608dbfa511ee072f905ac06087a07"
+  version "0.9.15"
+  sha256 "6195e4ff59b854c285560c86d083627a9d0e390fa0d701f5d45b50e9025a5253"
 
   url "https://prune.digitalarc.lk/downloads/Prune_#{version}_universal.dmg"
   name "Prune"
